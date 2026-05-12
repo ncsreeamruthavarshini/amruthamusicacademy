@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Amrutha Music Academy</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+<div class="logo-section">
+<img src="logo.jpg" class="logo">
+<h1>Amrutha Music Academy</h1>
+</div>
+
+<nav class="navbar">
+
+<a href="index.html">HOME</a>
+
+<a href="gallery.html">GALLERY</a>
+
+<!-- MUSIC EXAMS -->
+
+<div class="dropdown">
+
+<a href="#" class="dropbtn">
+MUSIC EXAMS
+</a>
+
+<div class="dropdown-content">
+
+<!-- CERTIFICATE -->
+
+<div class="submenu">
+
+<a href="#">
+Certificate ▸
+</a>
+
+<div class="submenu-content">
+
+<a href="certificate-about.html">
+About Course
+</a>
+
+<a href="certificate-theory.html">
+Theory 🔒
+</a>
+
+<a href="certificate-practical.html">
+Practical 🔒
+</a>
+
+<a href="certificate-pyq.html">
+PYQ's 🔒
+</a>
+
+</div>
+
+</div>
+
+
+
+<!-- DIPLOMA -->
+
+<div class="submenu">
+
+<a href="#">
+Diploma ▸
+</a>
+
+<div class="submenu-content">
+
+<a href="diploma-about.html">
+About Course
+</a>
+
+<a href="diploma-theory.html">
+Theory 🔒
+</a>
+
+<a href="diploma-practical.html">
+Practical 🔒
+</a>
+
+<a href="diploma-pyq.html">
+PYQ's 🔒
+</a>
+
+</div>
+
+</div>
+
+
+
+<!-- MA -->
+
+<div class="submenu">
+
+<a href="#">
+M.A ▸
+</a>
+
+<div class="submenu-content">
+
+<a href="ma-about.html">
+About Course
+</a>
+
+<a href="ma-theory.html">
+Theory 🔒
+</a>
+
+<a href="ma-practical.html">
+Practical 🔒
+</a>
+
+<a href="ma-pyq.html">
+PYQ's 🔒
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+
+<a href="register.html">REGISTER</a>
+
+<a href="admin-dashboard.html">LOGIN</a>
+
+</nav>
+
+
+</header>
+
+<!-- SCROLLING QUOTES -->
+
+<div class="marquee">
+<div class="marquee-content">
+
+🎵 Music gives a soul to the universe •
+🎻 Where words fail, music speaks •
+🎶 Preserving Indian Classical Traditions •
+🎼 Learn • Practice • Perform • Shine •
+🎤 Music is the divine way to tell beautiful things •
+
+</div>
+</div>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+<div class="slider">
+
+<div class="slides">
+
+<img src="KPG02402.JPG">
+<img src="KPG02459.JPG">
+<img src="KPG02460.JPG">
+<img src="KPG02402.JPG">
+
+</div>
+
+</div>
+
+<div class="hero-text">
+
+<h2>Welcome to <br> Amrutha Music Academy!</h2>
+
+<p>
+Preserving Indian Classical Music & Culture
+</p>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about-section">
+
+<h2 class="section-title">About Our Academy</h2>
+
+<p class="about-text">
+
+Amrutha Music Academy is dedicated to nurturing talent in Indian Classical Music,
+Violin, Vocal, Veena, and Cultural Arts through professional training,
+concert exposure, and cultural preservation.
+
+</p>
+
+</section>
+
+<!-- COURSES -->
+
+<section>
+
+<h2 class="section-title">Our Courses</h2>
+
+<div class="cards-container">
+
+<div class="card" onclick="openPopup('vocal')">
+<h3>Carnatic Vocal</h3>
+<p>Carnatic vocal training for beginners & advanced learners.</p>
+</div>
+
+<div class="card" onclick="openPopup('violin')">
+<h3>Violin</h3>
+<p>Professional violin classes and stage preparation.</p>
+</div>
+
+<div class="card" onclick="openPopup('veena')">
+<h3>Veena</h3>
+<p>Traditional veena learning with expert guidance.</p>
+</div>
+
+
+
+<div class="card" onclick="openPopup('film')">
+<h3>Film/Lite Music</h3>
+<p>Training in film and light music for beginners & advanced learners.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- POPUP -->
+
+<div id="popup" class="popup">
+
+<div class="popup-content">
+
+<span class="close" onclick="closePopup()">&times;</span>
+
+<h2 id="popup-title"></h2>
+
+<p id="popup-text"></p>
+
+</div>
+
+</div>
+<!-- TESTIMONIALS -->
+
+<section class="testimonials">
+
+<h2 class="section-title">
+Student Testimonials
+</h2>
+
+
+<div class="testimonial-slider">
+
+<div class="testimonial-track">
+
+
+<!-- TESTIMONIAL 1 -->
+
+<div class="testimonial-card">
+
+
+<h3>Ananya S</h3>
+
+<p class="role">
+Carnatic Vocal Student
+</p>
+
+<p class="review">
+“Amrutha Music Academy gave me strong
+foundations in Carnatic music. The teaching
+method is inspiring and systematic.”
+</p>
+
+</div>
+
+
+
+<!-- TESTIMONIAL 2 -->
+
+<div class="testimonial-card">
+
+
+<h3>Rahul Krishna</h3>
+
+<p class="role">
+Violin Student
+</p>
+
+<p class="review">
+“The practical lessons and personal attention
+helped me improve tremendously in violin.”
+</p>
+
+</div>
+
+
+
+<!-- TESTIMONIAL 3 -->
+
+<div class="testimonial-card">
+
+
+<h3>Sneha R</h3>
+
+<p class="role">
+Diploma Student
+</p>
+
+<p class="review">
+“Theory materials and exam preparation support
+were extremely useful and easy to understand.”
+</p>
+
+</div>
+
+
+
+<!-- DUPLICATE FOR SMOOTH LOOP -->
+
+<div class="testimonial-card">
+
+
+<h3>Ananya S</h3>
+
+<p class="role">
+Carnatic Vocal Student
+</p>
+
+<p class="review">
+“Amrutha Music Academy gave me strong
+foundations in Carnatic music.”
+</p>
+
+</div>
+
+
+
+<div class="testimonial-card">
+
+
+
+<h3>Rahul Krishna</h3>
+
+<p class="role">
+Violin Student
+</p>
+
+<p class="review">
+“The practical lessons helped me improve
+tremendously in violin.”
+</p>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+<!-- YOUTUBE -->
+
+<section>
+
+<h2 class="section-title">YouTube Videos</h2>
+
+<div class="video-container">
+
+<iframe
+src="https://www.youtube.com/embed/t0mrxfRRCXQ"
+allowfullscreen>
+</iframe>
+
+<iframe
+src="https://www.youtube.com/embed/x8b90g-yuf4"
+allowfullscreen>
+</iframe>
+
+</div>
+
+</section>
+
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-content">
+
+
+        <!-- COLUMN 1 -->
+
+        <div class="footer-left">
+
+            <h3>About AMA</h3>
+
+            <p>
+            Learn Carnatic Music,
+            Violin, Vocal and Classical Arts
+            from experienced teachers in a peaceful
+            musical environment.
+            </p>
+
+        </div>
+
+
+        <!-- COLUMN 2 -->
+
+        <div class="footer-links">
+
+            <h3>Quick Links</h3>
+
+            <a href="index.html">Home</a>
+
+            <a href="about.html">About</a>
+
+            <a href="gallery.html">Gallery</a>
+
+            <a href="events.html">Events</a>
+
+            <a href="register.html">Register</a>
+
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+
+        <!-- COLUMN 3 -->
+
+        <div class="footer-social">
+
+            <h3>Contact</h3>
+
+            <p>
+            Hyderabad, Telangana
+            </p>
+
+            <p>
+            +91 9876543210
+            </p>
+
+            <p>
+            amruthamusicacademy@gmail.com
+            </p>
+
+
+            <!-- SOCIAL ICONS -->
+
+            <div class="social-icons">
+
+                <a href="https://instagram.com/sreeamruthaviolin"
+                target="_blank">
+
+                <i class="fab fa-instagram"></i>
+
+                </a>
+
+
+                <a href="https://facebook.com"
+                target="_blank">
+
+                <i class="fab fa-facebook-f"></i>
+
+                </a>
+
+
+                <a href="https://youtube.com"
+                target="_blank">
+
+                <i class="fab fa-youtube"></i>
+
+                </a>
+
+
+                <a href="https://linkedin.com"
+                target="_blank">
+
+                <i class="fab fa-linkedin-in"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- COPYRIGHT -->
+
+    <div class="footer-bottom">
+
+        <p>
+        © 2026 Amrutha Music Academy.
+        All Rights Reserved.
+        </p>
+
+        <p>
+        Privacy Policy | Terms & Conditions
+        </p>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
+<!-- SCRIPT -->
+
+<script>
+
+function openPopup(course){
+
+const popup = document.getElementById("popup");
+const title = document.getElementById("popup-title");
+const text = document.getElementById("popup-text");
+
+popup.style.display = "flex";
+
+if(course === "vocal"){
+title.innerHTML = "Carnatic Vocal";
+text.innerHTML =
+"Carnatic vocal training including shruthi, swaras, varnams, kritis and concert preparation.";
+}
+
+if(course === "violin"){
+title.innerHTML = "Violin";
+text.innerHTML =
+"Professional violin classes for beginners and advanced students with live performance training.";
+}
+
+if(course === "veena"){
+title.innerHTML = "Veena";
+text.innerHTML =
+"Traditional veena classes focusing on gamakas, compositions and classical techniques.";
+}
+
+if(course === "film"){
+title.innerHTML = "Film/Lite Music";
+text.innerHTML =
+"Carnatic vocal training including shruthi, swaras, varnams, kritis and concert preparation.";
+}
+
+}
+
+function closePopup(){
+document.getElementById("popup").style.display = "none";
+}
+
+</script>
+
+</body>
+</html>
